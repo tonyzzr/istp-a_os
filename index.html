@@ -217,6 +217,35 @@
             transform: translateY(-2px);
         }
 
+        .panel-sleep {
+            border-color: #5c6bc0;
+        }
+
+        .panel-sleep:hover {
+            border-color: #3949ab;
+            background: linear-gradient(135deg, rgba(92, 107, 192, 0.05) 0%, rgba(255, 255, 255, 0.95) 100%);
+        }
+
+        .panel-sleep h2 {
+            color: #3949ab;
+        }
+
+        .panel-sleep .panel-features li::before {
+            color: #5c6bc0;
+        }
+
+        .panel-sleep .panel-cta {
+            background: linear-gradient(135deg, #5c6bc0 0%, #3949ab 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(92, 107, 192, 0.3);
+        }
+
+        .panel-sleep .panel-cta:hover {
+            background: linear-gradient(135deg, #3949ab 0%, #303f9f 100%);
+            box-shadow: 0 6px 20px rgba(57, 73, 171, 0.4);
+            transform: translateY(-2px);
+        }
+
         /* Footer */
         footer {
             background: rgba(255, 255, 255, 0.95);
@@ -300,6 +329,10 @@
         .panel:nth-child(2) {
             animation-delay: 0.2s;
         }
+
+        .panel:nth-child(3) {
+            animation-delay: 0.3s;
+        }
     </style>
 </head>
 <body>
@@ -347,6 +380,25 @@
                 </div>
                 <a href="infp_os.html" class="panel-cta">进入系统 →</a>
             </div>
+
+            <!-- Sleep & Energy Panel -->
+            <div class="panel panel-sleep" onclick="window.location.href='sleep-energy-manual.html'">
+                <span class="panel-icon">🌙</span>
+                <h2>睡眠与精力</h2>
+                <div class="panel-subtitle">Sleep & Energy Manual</div>
+                <div class="panel-description">
+                    科学管理睡眠周期与精力分配，为高效执行提供生理基础
+                </div>
+                <div class="panel-features">
+                    <ul>
+                        <li>睡眠周期分析与优化</li>
+                        <li>精力曲线追踪</li>
+                        <li>恢复策略 · 节律调整</li>
+                        <li>与 BOS 系统深度整合</li>
+                    </ul>
+                </div>
+                <a href="sleep-energy-manual.html" class="panel-cta">进入指南 →</a>
+            </div>
         </div>
     </div>
 
@@ -356,6 +408,7 @@
         <div class="footer-links">
             <a href="istp.html">ISTP-A 系统</a>
             <a href="infp_os.html">INFP 系统</a>
+            <a href="sleep-energy-manual.html">睡眠与精力</a>
         </div>
         <p style="margin-top: 1rem; font-size: 0.85rem; color: #999;">
             © 2025 · 为每一种认知模式找到最适合的道路
@@ -383,6 +436,8 @@
                 window.location.href = 'istp.html';
             } else if (e.key === '2') {
                 window.location.href = 'infp_os.html';
+            } else if (e.key === '3') {
+                window.location.href = 'sleep-energy-manual.html';
             }
         });
 
