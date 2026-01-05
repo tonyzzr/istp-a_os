@@ -7,6 +7,10 @@
     {
       "source": "/infp",
       "destination": "/infp_os.html"
+    },
+    {
+      "source": "/sleep-energy-manual",
+      "destination": "/sleep-energy-manual.html"
     }
   ],
   "cleanUrls": true,
